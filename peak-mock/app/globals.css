@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-peak-bg:         #0C0E0D;
+  --color-peak-teal:       #00909C;
+  --color-peak-teal-bright:#54D8E4;
+  --color-peak-gold:       #D8B478;
+  --color-peak-green:      #108048;
+  --color-peak-blue:       #1E6FB0;
+  --color-peak-white:      #FFFFFF;
+  --color-peak-grey:       #D7DAD9;
+
+  --font-sans: var(--font-montserrat), 'Helvetica Neue', Arial, sans-serif;
+
+  --radius-peak: 10px;
+}
+
+html, body {
+  background-color: #0C0E0D;
+  color: #D7DAD9;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 36s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-10px); }
+}
+
+.float-panel {
+  animation: float 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .marquee-track { animation: none; }
+  .float-panel   { animation: none; }
+}
