@@ -19,6 +19,16 @@ Open [http://localhost:3000](http://localhost:3000).
 - `public/` — Static assets (hero video, icons)
 - `docs/` — Page copy and production brief
 
+## Deploy on Vercel
+
+The Next.js app lives at the **repository root** (not in a subfolder).
+
+1. Import [github.com/kamaldeep212/Peakassetmanagement](https://github.com/kamaldeep212/Peakassetmanagement) on Vercel.
+2. In **Project Settings → General → Root Directory**, leave it **empty** (or `.`).
+   - If it still says `peak-mock`, clear that — the folder was removed and Vercel will 404.
+3. Framework preset: **Next.js** (auto-detected).
+4. Click **Redeploy** after saving.
+
 ## Reference
 
 - Page copy: `docs/Peak_Page_Content.md`
