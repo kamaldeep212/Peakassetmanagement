@@ -17,7 +17,7 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# TypeScript
+# TypeScript cache (keep next-env.d.ts)
 *.tsbuildinfo
 
 # Vercel
